@@ -1,5 +1,7 @@
 # CUDA Recipes
 
+[VRAM tier map](https://github.com/majorminorlabs/vram-tier-map) · [ROCm recipes](https://github.com/majorminorlabs/rocm-recipes) · [Model comparisons](https://github.com/majorminorlabs/research-model-comparisons) · [All projects](https://github.com/majorminorlabs/majorminorlabs)
+
 I run reproducible inference tests on NVIDIA CUDA GPUs and publish the write-ups in [CUDA Recipes](https://majorminor.xyz/research/cuda-recipes).
 
 Each folder is one study: the frozen task suite, validation scripts, sanitized trial results, environment records, charts, and a summary of findings.
